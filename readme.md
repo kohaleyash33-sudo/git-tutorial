@@ -1,0 +1,12 @@
+ # The best github repo out there
+This is readme 
+The best ways are:
+ - Eat
+ - Sleep
+ - Code
+
+Thank You!
+
+ # Summary
+ Its a nice repo
+ 
